@@ -5,8 +5,7 @@ Welcome to ProEthos! ProEthos is a web-based platform that facilitates the prese
 
 To adopt ProEthos for a local committee’s use, the first step is to install it on an institution’s own server. A list of its basic requirements and instructions about how to install it can be found on our GitHub page: https://github.com/bireme/proethos. Installation of the system on a server Ubuntu 14.04 LTS is highly recommended; it can also be installed in a server on a Windows-based operating system.
 
-* Once ProEthos has been successfully installed in a server at the local level, the main screen should look like the image below:![ProEthos Main](http://proethos.consult.bvsalud.org/proethos_logo_2.png)
-
+* Once ProEthos has been successfully installed in a server at the local level, the main screen should look like the image below:![](http://proethos.curso.bvsalud.org/login)
 
 
 
